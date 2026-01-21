@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Shortly URL shortening API Challenge</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .footer-1 {
+        background-image: url(images/bg-boost-desktop.svg);
+
+        background-repeat: no-repeat;
+      }
+      .shorten {
+        background-image: url(images/bg-boost-desktop.svg);
+
+        background-repeat: no-repeat;
+      }
+    </style>
+  </head>
+  <body class="min-h-screen bg-gray-50 flex flex-col py-10 gap-15">
+    <navbar class="flex justify-between items-center px-10">
+      <div class="left-nav flex gap-50 items-center md:gap-10">
+        <img src="images/logo.svg" />
+        <img class="md:hidden" src="images/icon-hamburger.svg" />
+        <div class="link hidden md:flex md:gap-10">
+          <p class="text-gray-500">Features</p>
+          <p class="text-gray-500">Pricing</p>
+          <p class="text-gray-500">Resources</p>
+        </div>
+      </div>
+      <div class="buttons gap-10 hidden md:flex">
+        <button class="text-gray-500">Log In</button>
+        <button
+          class="bg-teal-400 px-6 py-1 text-white rounded-[20px] hover:bg-teal-600"
+        >
+          Sign Up
+        </button>
+      </div>
+    </navbar>
+
+    <header
+      class="flex py5 flex-col gap-5 justify-center px-10 md:flex-row md:py-10 md:gap-60"
+    >
+      <div
+        class="title flex flex-col gap-10 items-center py-15 md:gap-15 md:items-start"
+      >
+        <div class="name flex flex-col gap-5 md:w-150">
+          <h1
+            class="text-[50px] text-gray-950 font-bold leading-15 text-center md:text-start md:text-[80px] md:leading-23"
+          >
+            More than just shorter links
+          </h1>
+          <p class="text-gray-400 text-center text-[25px] md:text-start">
+            Build your brand’s recognition and get detailed insights on how your
+            links are performing.
+          </p>
+        </div>
+        <button
+          class="bg-teal-400 text-white rounded-[30px] px-10 py-3 text-[20px] hover:bg-teal-600"
+        >
+          Get started
+        </button>
+      </div>
+      <img src="images/illustration-working.svg" />
+    </header>
+    <div class="part1 px-5 md:px-45">
+      <div
+        class="shorten bg-purple-950 p-5 flex flex-col items-center justify-center rounded-[10px] gap-5 h-40 md:flex-row"
+      >
+        <input
+          class="bg-white h-20 text-gray-500 rounded-[5px] w-[320px] text-[20px] md:w-[1000px] md:rounded-[10px]"
+          type="text"
+          placeholder=" Shorten a link here..."
+        />
+        <button
+          class="bg-teal-400 h-20 font-bold w-[320px] hover:bg-teal-600 text-white rounded-[5px] text-[20px] md:w-[300px] md:rounded-[10px]"
+        >
+          Shorten It!
+        </button>
+      </div>
+    </div>
+    <div class="statictics px-10">
+      <h1
+        class="text-[30px] text-gray-950 font-bold leading-15 text-center md:text-[40px]"
+      >
+        Advanced Statistics
+      </h1>
+      <p class="text-gray-400 text-center text-[20px]">
+        Track how your links are performing across the web with our advanced
+        statistics dashboard.
+      </p>
+    </div>
+    <div class="cards flex flex-col gap-10 px-10 md:flex-row md:py-15">
+      <div
+        class="card bg-white flex flex-col items-center justify-center p-10 gap-5"
+      >
+        <div
+          class="circle bg-purple-950 rounded-full w-25 h-25 flex justify-center items-center"
+        >
+          <img class="w-10 h-10" src="images/icon-brand-recognition.svg" />
+        </div>
+        <h2 class="text-[25px] text-gray-950 font-bold">Brand Recognition</h2>
+        <p class="text-gray-400 text-center text-[15px]">
+          Boost your brand recognition with each click. Generic links don’t mean
+          a thing. Branded links help instil confidence in your content.
+        </p>
+      </div>
+      <div
+        class="card bg-white flex flex-col items-center justify-center p-10 gap-5"
+      >
+        <div
+          class="circle bg-purple-950 rounded-full w-25 h-25 flex justify-center items-center"
+        >
+          <img class="w-10 h-10" src="images/icon-detailed-records.svg" />
+        </div>
+        <h2 class="text-[25px] text-gray-950 font-bold">Detailed Records</h2>
+        <p class="text-gray-400 text-center text-[15px]">
+          Gain insights into who is clicking your links. Knowing when and where
+          people engage with your content helps inform better decisions.
+        </p>
+      </div>
+      <div
+        class="card bg-white flex flex-col items-center justify-center p-10 gap-5"
+      >
+        <div
+          class="circle bg-purple-950 rounded-full w-25 h-25 flex justify-center items-center"
+        >
+          <img class="w-10 h-10" src="images/icon-brand-recognition.svg" />
+        </div>
+        <h2 class="text-[25px] text-gray-950 font-bold">Fully Customizable</h2>
+        <p class="text-gray-400 text-center text-[15px]">
+          Improve brand awareness and content discoverability through
+          customizable links, supercharging audience engagement.
+        </p>
+      </div>
+    </div>
+    <footer class="flex flex-col">
+      <div
+        class="footer-1 bg-purple-950 flex flex-col justify-center items-center h-60 text-white gap-5"
+      >
+        <p class="text-[30px] font-bold">Boost your links today</p>
+        <button
+          class="bg-teal-400 text-white rounded-[30px] px-10 py-3 text-[20px] hover:bg-teal-600"
+        >
+          Get started
+        </button>
+      </div>
+      <div
+        class="footer-2 flex flex-col gap-15 items-center bg-gray-800 p-10 md:flex-row md:items-start md:justify-around"
+      >
+        <div class="logo">
+          <img src="images/logo.svg" />
+        </div>
+        <div class="links flex flex-col gap-15 md:flex-row">
+          <div class="link text-center flex flex-col gap-5 md:text-start">
+            <p class="text-white font-medium">Features</p>
+            <p class="text-gray-300">Link Shortening</p>
+            <p class="text-gray-300">Branded Links</p>
+            <p class="text-gray-300">Analytics</p>
+          </div>
+          <div class="link text-center flex flex-col gap-5 md:text-start">
+            <p class="text-white font-medium">Resources</p>
+            <p class="text-gray-300">Blog</p>
+            <p class="text-gray-300">Support</p>
+          </div>
+          <div class="link text-center flex flex-col gap-5 md:text-start">
+            <p class="text-white font-medium">Company</p>
+            <p class="text-gray-300">About</p>
+            <p class="text-gray-300">Our team</p>
+            <p class="text-gray-300">Careers</p>
+            <p class="text-gray-300">Contact</p>
+          </div>
+        </div>
+        <div class="icons flex gap-10">
+          <img src="images/icon-facebook.svg" />
+          <img src="images/icon-twitter.svg" />
+          <img src="images/icon-pinterest.svg" />
+          <img src="images/icon-instagram.svg" />
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
